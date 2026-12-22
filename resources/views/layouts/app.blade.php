@@ -133,8 +133,8 @@
   <div class="min-h-screen bg-surface flex flex-col lg:flex-row">
 
     <!-- Left Sidebar Navigation -->
-    <aside class="w-full lg:w-64 shrink-0 bg-surface-sidebar text-on-surface-sidebar border-b lg:border-b-0 lg:border-r border-outline-subtle p-gutter-lg flex flex-col justify-between gap-gutter-lg no-print">
-      <div class="flex flex-col gap-gutter-xl">
+    <aside class="w-full lg:w-64 shrink-0 bg-surface-sidebar text-on-surface-sidebar border-b lg:border-b-0 lg:border-r border-outline-subtle p-gutter-lg flex flex-col justify-between gap-gutter-lg no-print lg:sticky lg:top-0 lg:h-screen lg:self-start">
+      <div class="flex flex-col gap-gutter-xl lg:min-h-0 lg:overflow-y-auto">
         <!-- Brand Mark -->
         <div class="flex items-center gap-gutter-sm px-gutter-xs">
           <div class="w-10 h-10 rounded-md bg-wood-amber-tint text-on-wood-amber-tint border border-outline-subtle flex items-center justify-center shrink-0" aria-hidden="true">
@@ -195,7 +195,7 @@
       </div>
 
       <!-- Staff Profile & Logout Footer -->
-      <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-subtle px-gutter-xs">
+      <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-subtle px-gutter-xs shrink-0">
         <div class="flex items-center gap-gutter-sm">
           <div class="w-9 h-9 rounded-full bg-amber-pill text-on-amber-pill flex items-center justify-center shrink-0 font-label text-label-sm">
             <span>{{ $inisial }}</span>
